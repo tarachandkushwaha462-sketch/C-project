@@ -1,0 +1,2 @@
+#include "system.h"
+int main(void){User u;int x;init();for(;;){puts("\n=== WASTE COLLECTION & MUNICIPAL COMPLAINT SYSTEM ===\n1 Citizen registration\n2 Citizen login\n3 Admin login\n4 Worker login\n5 Track complaint by ID\n0 Exit");x=number("Choice: ",0,5);switch(x){case 1:registerCitizen();break;case 2:if(login(CITIZEN,&u))citizenMenu(&u);break;case 3:if(login(ADMIN,&u))adminMenu(&u);break;case 4:if(login(WORKER,&u))workerMenu(&u);break;case 5:track(NULL,0);break;case 0:puts("Goodbye.");return 0;}}}
