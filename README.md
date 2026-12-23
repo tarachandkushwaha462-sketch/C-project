@@ -1,53 +1,15 @@
-# C-project
- The Waste Collection and Municipal Complaint System is a C-based application that lets citizens report waste issues and track complaints. Admins review complaints, assign workers, monitor progress, while workers update task status. It improves communication, accountability, and efficiency in municipal waste management.
-# 🌱 Waste Collection & Municipal Complaint Management System
+# Waste Collection and Municipal Complaint Management System — C language
 
-An intelligent municipal waste management platform developed using the C programming language to simplify waste collection, manage public complaints, and improve coordination between citizens, administrators, and waste collection workers.
+## Compile
+From the project root:
+- Windows MinGW: `gcc -std=c11 -Wall -Wextra -Iinclude src/*.c -o waste.exe`
+- Run: `waste.exe`
+- Linux/macOS: `gcc -std=c11 -Wall -Wextra -Iinclude src/*.c -o waste && ./waste`
 
-## 🚀 Features
+Default demo admin: `admin@cleancity.local` / `Admin@123`.
 
-- Citizen Registration and Login
-- Administrator Login and Dashboard
-- Worker Registration and Management
-- Waste Collection Complaint Registration
-- Complaint Tracking Using Unique ID
-- Automatic Complaint Priority Suggestions
-- Complaint Review and Management
-- Worker Assignment and Task Management
-- Task Progress Updates
-- Verification Code for Task Completion
-- Notification Management
-- Citizen Feedback and Rating System
-- Complaint Statistics and Report Generation
-- File-Based Data Storage
+## Included
+Citizen registration/login, admin and worker roles, complaint entry, category and keyword-based priority suggestion, manual GPS coordinate entry, complaint tracking, worker creation/assignment, task progress, verification code, reports/hotspot candidate listing, notifications, feedback, and persistent binary file storage.
 
-## 🛠️ Technologies Used
-
-- C Programming Language
-- C11 Standard
-- GCC Compiler
-- Structures and Enumerations
-- Functions and Modular Programming
-- File Handling
-- Header Files
-
-## 📂 Project Structure
-
-Waste-Collection-Management/
-│
-├── include/
-│   └── system.h
-│
-├── src/
-│   ├── main.c
-│   ├── citizen.c
-│   ├── admin.c
-│   ├── worker.c
-│   └── common.c
-│
-├── data/
-│   └── .keep
-│
-├── README.md
-└── .gitignore
-
+## Notes
+This is a terminal C11 application. A standard C console program cannot directly provide a web dashboard, actual camera uploads, live map tiles, email/SMS delivery, QR scanning, or machine-learning AI without additional libraries/services. Photo filename/reference and GPS coordinates are recorded; keyword classification is a simple rule-based demonstration. Passwords are plain text for beginner readability and must be replaced with secure hashing for real use. Binary records are local demo storage.
